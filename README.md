@@ -1,5 +1,6 @@
-## Hi there 👋
+Hi, I'm Krishna. I build AI systems, and I write about the work at [krishnadevpalem.hashnode.dev](https://krishnadevpalem.hashnode.dev/).
 
+The repos below explain themselves. Say hello anytime.
 <!--
 **KrishnaDev-Palem/KrishnaDev-Palem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
