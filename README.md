@@ -1,4 +1,4 @@
-Hi, I'm Krishna. I build AI systems, and I write about the work at [krishnadevpalem.hashnode.dev](https://krishnadevpalem.hashnode.dev/).
+Hi, I'm Krishna. I build AI systems, and I write about the work at [krishnadev.me](https://krishnadev.me).
 
 The repos below explain themselves. Say hello anytime.
 <!--
